@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renova Academy - École privée à Draâ El Mizan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <a class="brand" href="#accueil">
+      <img src="images/logo.jpg" alt="">
+      Renova Academy
+    </a>
+    <button id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="#cours">Nos cours</a>
+      <a href="#tcf">TCF / DELF / IELTS</a>
+      <a href="#formations">Formations</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#inscription">S'inscrire</a>
+    </nav>
+  </header>
+
+  <!-- Accueil -->
+  <section id="accueil" class="hero">
+    <div class="hero-text">
+      <span class="label">École privée à Draâ El Mizan</span>
+      <h1>Construisez votre avenir avec <em>Renova Academy</em></h1>
+      <p>Soutien scolaire, langues étrangères et formations professionnelles.</p>
+      <a class="btn gold" href="#inscription">S'inscrire</a>
+      <a class="btn outline" href="#formations">Voir les formations</a>
+    </div>
+  </section>
+
+  <!-- Points forts -->
+  <div class="features">
+    <a href="#cours">
+      <b>Soutien scolaire</b>
+      <span>Tous les niveaux</span>
+    </a>
+    <a href="#cours">
+      <b>3 langues</b>
+      <span>Français, anglais, allemand</span>
+    </a>
+    <a href="#tcf">
+      <b>Examens</b>
+      <span>TCF, DELF, IELTS</span>
+    </a>
+    <a href="#formations">
+      <b>Formations</b>
+      <span>Accélérées : 1 à 2 semaines</span>
+    </a>
+  </div>
+
+  <!-- Cours -->
+  <section id="cours">
+    <h2>Nos cours</h2>
+    <div class="grid">
+
+      <article class="card">
+        <img src="images/scolaire.png" alt="Soutien scolaire">
+        <div>
+          <h3>Soutien scolaire</h3>
+          <p>Pour tous les niveaux, en groupe ou en individuel.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/langues.png" alt="Langues étrangères">
+        <div>
+          <h3>Langues étrangères</h3>
+          <p>Français, anglais et allemand, par niveau, en groupe ou en individuel.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="images/prescolaire.png" alt="Cours préscolaires">
+        <div>
+          <h3>Cours préscolaires</h3>
+          <p>Un accompagnement pour les plus petits.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- TCF / DELF / IELTS -->
+  <section id="tcf" class="split">
+    <img src="images/tcf.png" alt="Préparation aux examens de langue">
+    <div>
+      <h2>Préparation TCF, DELF et IELTS</h2>
+      <p>Préparez votre examen de langue avec Renova Academy.</p>
+      <ul>
+        <li><b>TCF</b> : Test de connaissance du français</li>
+        <li><b>DELF</b> : Diplôme d'études en langue française</li>
+        <li><b>IELTS</b> : examen international d'anglais</li>
+      </ul>
+      <a class="btn" href="#inscription">Demander des informations</a>
+    </div>
+  </section>
+
+  <!-- Formations -->
+  <section id="formations">
+    <h2>Formations professionnelles accélérées</h2>
+    <div class="grid">
+
+      <article class="f">
+        <img src="images/educatrice.png" alt="Éducatrice de crèche">
+        <h3>Éducatrice de crèche</h3>
+        <p>Formation accélérée.</p>
+        <b>1 semaine</b>
+      </article>
+
+      <article class="f">
+        <img src="images/assistant.png" alt="Assistant médical">
+        <h3>Assistant médical</h3>
+        <p>Formation accélérée.</p>
+        <b>1 semaine</b>
+      </article>
+
+      <article class="f">
+        <img src="images/vendeur.png" alt="Vendeur en pharmacie">
+        <h3>Vendeur en pharmacie</h3>
+        <p>Formation accélérée.</p>
+        <b>2 semaines</b>
+      </article>
+
+      <article class="f">
+        <img src="images/informatique.png" alt="Pack informatique complet">
+        <h3>Pack informatique complet</h3>
+        <p>Bureautique, secrétariat et agent de saisie.</p>
+        <b>2 semaines</b>
+      </article>
+
+      <article class="f">
+        <img src="images/grh.png" alt="Gestion des ressources humaines">
+        <h3>GRH</h3>
+        <p>Gestion des ressources humaines.</p>
+        <b>Bientôt</b>
+      </article>
+
+      <article class="f">
+        <img src="images/formateur.png" alt="Formateur des formateurs">
+        <h3>Formateur des formateurs</h3>
+        <p>Ouverture prévue plus tard.</p>
+        <b>Bientôt</b>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Inscription -->
+  <section id="inscription">
+    <h2>Inscription</h2>
+    <form id="form">
+      <label>
+        Nom et prénom
+        <input name="nom" required>
+      </label>
+      <label>
+        Téléphone
+        <input name="tel" type="tel" required>
+      </label>
+      <label>
+        Cours ou formation
+        <select name="choix">
+          <option>Préparation TCF</option>
+          <option>Préparation DELF</option>
+          <option>Préparation IELTS</option>
+          <option>Soutien scolaire</option>
+          <option>Français</option>
+          <option>Anglais</option>
+          <option>Allemand</option>
+          <option>Cours préscolaires</option>
+          <option>Éducatrice de crèche</option>
+          <option>Assistant médical</option>
+          <option>Vendeur en pharmacie</option>
+          <option>Pack informatique complet</option>
+        </select>
+      </label>
+      <button class="btn">Préparer l'e-mail</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <footer id="contact">
+    <div>
+      <h3>Renova Academy</h3>
+      <p>Rue Ibn Badis, en face du primaire TOUAH Fatma (école des filles), à côté de l'arrêt de Sanana, Draâ El Mizan, W. Tizi Ouzou</p>
+    </div>
+    <div>
+      <h3>Téléphone</h3>
+      <p class="phones">
+        <a href="tel:+213542750962">05 42 75 09 62</a>
+        <a href="tel:+213796164600">07 96 16 46 00</a>
+        <a href="tel:+213666469841">06 66 46 98 41</a>
+      </p>
+    </div>
+    <div>
+      <h3>Suivez-nous</h3>
+      <p>
+        <a href="mailto:renovaacademy24@gmail.com">renovaacademy24@gmail.com</a><br>
+        <a href="https://www.instagram.com/renova_academy24/">Instagram : renova_academy24</a><br>
+        Facebook : Renova Academy
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile
+    const menu = document.querySelector('#menu');
+    const head = document.querySelector('header');
+    const toggle = open => menu.setAttribute('aria-expanded', head.classList.toggle('open', open));
+
+    menu.onclick = () => toggle();
+    document.querySelectorAll('nav a').forEach(a => a.onclick = () => toggle(false));
+
+    // Formulaire d'inscription
+    document.querySelector('#form').onsubmit = e => {
+      e.preventDefault();
+      const d = new FormData(e.target);
+      const body = `Nom : ${d.get('nom')}\nTéléphone : ${d.get('tel')}\nChoix : ${d.get('choix')}`;
+      location.href = 'mailto:renovaacademy24@gmail.com?subject=Inscription&body=' + encodeURIComponent(body);
+    };
+
+    // Ombre du menu au défilement
+    addEventListener('scroll', () => head.classList.toggle('scrolled', scrollY > 20));
+
+    // Image manquante : on garde un fond dégradé
+    document.querySelectorAll('img').forEach(img => {
+      const hide = () => img.src = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+      if (img.complete && !img.naturalWidth) hide();
+      else img.addEventListener('error', hide, { once: true });
+    });
+
+    // Animation au défilement
+    const seen = new IntersectionObserver(list => list.forEach(x => {
+      if (x.isIntersecting) {
+        x.target.classList.add('show');
+        seen.unobserve(x.target);
+      }
+    }), { threshold: .12 });
+
+    document.querySelectorAll('h2, .card, .f, .split > *, .features a, form').forEach((el, i) => {
+      el.classList.add('reveal');
+      el.style.transitionDelay = (i % 3) * 120 + 'ms';
+      seen.observe(el);
+    });
+  </script>
+
+</body>
+
+</html>
